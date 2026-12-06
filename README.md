@@ -1,5 +1,5 @@
 # PyMouse-Lifter
-This repository contains the codes and documents of the "PyMouse-Lifter: Real Time 3-D Pose Estimation for Mice with Only 2-D Annotation Via Data Synthesis" project in Dr. Tim Murphy's Lab at UBC.
+This repository contains the codes and documents of the "PyMouse Lifter: 3-D Pose Estimation for Mice with Only 2-D Annotation Via Data Synthesis" project in Dr. Tim Murphy's Lab at UBC.
 ![alt text](https://github.com/Haozong-Zeng/PyMouse-Lifter/blob/main/workflow.jpg)
 ## Documentation
 * [Getting started](docs/GETTING_STARTED.md): from a top-view video to 3D keypoints, features, and a behavior classifier.
