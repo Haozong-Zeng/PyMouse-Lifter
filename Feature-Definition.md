@@ -66,7 +66,7 @@ Feature Group B uses **aligned coordinates**. Feature Group C uses the **origina
 
 ## 2. Anatomical Keypoints
 
-The pose model returns 14 landmarks. The features use the first **8 anatomical landmarks**:
+The pose model returns 14 landmarks: the eight body keypoints below (indices 0–7) and six evenly spaced points along the tail (indices 8–13, the last at the tail tip). There are no paw keypoints. The features use only the **8 body keypoints**:
 
 | Index | Keypoint name |
 |------:|---------------|
@@ -120,7 +120,7 @@ The formula of Section 3.1 is evaluated over a square of at most 21 × 21 video 
 
 For this step only, missing 2-D positions are filled by linear interpolation over time, or with the nearest detected position at the ends of the recording. The value is 0 for the first frame, for an empty or zero-intensity region, and for a keypoint that is never detected in the recording.
 
-The mid-tail, tail-tip, and paw landmarks are not used.
+The six tail points (indices 8–13) are not used.
 
 **Interpretation:**
 Captures localized appearance changes associated with fine movements (e.g., grooming, head twitching).

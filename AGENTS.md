@@ -51,8 +51,9 @@ behavioral features, using only 2D keypoint annotation:
 ## Data conventions (do not change silently)
 
 * Keypoint order. The first eight keypoints must be: `nose, head, left_ear, right_ear,
-  neck, spine_center, lumbar_spine, tail_base`. The 14-keypoint YOLO model adds paws and
-  tail points after these; features use only the first eight.
+  neck, spine_center, lumbar_spine, tail_base`. The 14-keypoint YOLO model adds six evenly
+  spaced tail points after these (indices 8–13, the last at the tail tip); it has no paw
+  keypoints. Features use only the first eight.
 * `<video>_2D.npy`: float32 `(frames, K, 2)`, video pixels, NaN when missing.
 * `<video>_3D.npy`: float32 `(frames, K, 3)`. x and y are pixels of the 518 × 518 depth map
   from its centre (x right, y up); z is the depth-network output × 2.3529 and increases with
